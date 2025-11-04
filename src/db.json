@@ -1,0 +1,88 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Abhilash Potnuru",
+      "course": "MERN Stack Development",
+      "fee": "60000"
+    },
+    {
+      "id": "2",
+      "name": "John Doe",
+      "course": "Java Full Stack Development",
+      "fee": "90000"
+    },
+    {
+      "id": "3",
+      "name": "Ravi",
+      "course": "Data Science",
+      "fee": "50000"
+    },
+    {
+      "id": "4",
+      "name": "Ragav",
+      "course": "AWS",
+      "fee": "40000"
+    },
+    {
+      "id": "5",
+      "name": "Rana",
+      "course": "AWS",
+      "fee": "20000"
+    },
+    {
+      "id": "6",
+      "name": "raghu",
+      "course": "Java Full Stack",
+      "fee": "80000"
+    },
+    {
+      "id": "5",
+      "name": "Rana",
+      "course": "AWS",
+      "fee": "20000"
+    },
+    {
+      "id": "5",
+      "name": "jeeevan",
+      "course": "AWS",
+      "fee": "40000"
+    },
+    {
+      "id": "58",
+      "name": "pavan",
+      "course": "AWS",
+      "fee": "20000"
+    },
+    {
+      "id": "5454",
+      "name": "neeha",
+      "course": "Java Full Stack",
+      "fee": "8522"
+    },
+    {
+      "id": "511",
+      "name": "vasanth",
+      "course": "Java Full Stack",
+      "fee": "58000"
+    },
+    {
+      "id": "58",
+      "name": "prasanth",
+      "course": "AWS",
+      "fee": "85000"
+    },
+    {
+      "id": "99",
+      "name": "suri",
+      "course": "Data Science",
+      "fee": "87000"
+    },
+    {
+      "id": "6",
+      "name": "Rana",
+      "course": "Java Full Stack",
+      "fee": "20000"
+    }
+  ]
+}
